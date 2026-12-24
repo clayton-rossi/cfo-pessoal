@@ -1,53 +1,43 @@
 # Controlador de Bolso
 
-O Claude como seu controlador financeiro pessoal. Ele lê banco e cartão pelo Open Finance (só leitura), organiza os gastos em grupos, mostra DRE e fluxo de caixa com previsão de 30 dias e conta o que mais pesou no dia.
+O Claude como seu CFO pessoal. Ele lê banco e cartão pelo Open Finance (só leitura), organiza os gastos em grupos, mostra DRE e fluxo de caixa com previsão de 30 dias e conta o que mais pesou no dia.
 
 Projeto pessoal, para uso pessoal. Versão inicial (dezembro de 2026), ainda em validação: use por sua conta e risco e confira os números com o seu banco.
 
 ## Como instalar
 
-Copie um dos prompts abaixo e cole numa conversa nova no Claude.
-
-### Versão app no computador (4 passos)
-
-Os dados ficam em arquivos no seu computador. O painel se atualiza com o app aberto.
+Copie o prompt abaixo e cole numa conversa nova no Claude. São quatro passos (cinco, se os dados forem para a nuvem), e o Claude guia cada um.
 
 ```
-Quero instalar o Controlador de Bolso, meu controle financeiro pessoal no Claude (versão app no computador).
+Quero instalar o meu CFO pessoal no Claude: o Controlador de Bolso.
 
 1. Com a ferramenta de código, baixe este arquivo exatamente como está, sem resumir:
-https://raw.githubusercontent.com/clayton-rossi/controlador-de-bolso/1a0a45a3289a09dac905493a808da0008c672af4/app.md
-2. Leia o arquivo baixado do disco e siga as instruções dele comigo, um passo por mensagem.
+https://raw.githubusercontent.com/clayton-rossi/controlador-de-bolso/ed26eacd4028f19508c0f2e96e5900440d7e0cb8/cfo-pessoal.md
+2. Siga comigo as instruções que estão no começo desse arquivo, um passo por mensagem. Ele é grande: leia do disco só até a linha "# Arquivos embutidos" e extraia o resto com código.
+
+Antes de começar, verifique sozinho, sem me perguntar, se você consegue operar o meu Chrome nesta conversa. Se consegue, faça você mesmo tudo o que puder e pare só nas telas de login, de autorização e das chaves.
 
 Se não conseguir baixar o arquivo com código, pare e me avise. Não adivinhe o conteúdo.
 ```
 
-### Versão Supabase (5 passos)
+## O que o Claude verifica antes de começar
 
-Os dados ficam num banco de dados seu, na nuvem, e o painel se atualiza sozinho duas vezes por dia. Antes de começar, crie uma conta em supabase.com e ligue o conector do Supabase no Claude.
-
-```
-Quero instalar o Controlador de Bolso, meu controle financeiro pessoal no Claude (versão Supabase). Se eu ainda não tiver conta no Supabase ou o conector do Supabase ligado no Claude, me oriente antes de começar.
-
-1. Com a ferramenta de código, baixe este arquivo exatamente como está, sem resumir:
-https://raw.githubusercontent.com/clayton-rossi/controlador-de-bolso/1a0a45a3289a09dac905493a808da0008c672af4/supabase.md
-2. Leia o arquivo baixado do disco e siga as instruções dele comigo, um passo por mensagem.
-
-Se não conseguir baixar o arquivo com código, pare e me avise. Não adivinhe o conteúdo.
-```
+1. **Se ele consegue operar o seu Chrome.** Com a integração ligada, ele abre as páginas e clica por você, e para só nas telas de login, de autorização e das chaves. Sem ela, ele guia você passo a passo.
+2. **Onde os dados vão ficar.** Se você não tem nenhuma ferramenta de nuvem ligada ao Claude, os dados ficam em arquivos no seu computador e o painel se atualiza com o app aberto. Se tem, ele pergunta onde você prefere: na nuvem, com atualização automática, ou só no computador. Você não precisa criar conta em serviço nenhum além do Meu Pluggy.
 
 ## Se o Claude não conseguir baixar o arquivo
 
-Baixe `app.md` ou `supabase.md` deste repositório, anexe numa conversa nova e escreva: "Siga as instruções deste arquivo."
+Baixe `cfo-pessoal.md` deste repositório, anexe numa conversa nova e escreva: "Siga as instruções deste arquivo." É um arquivo só: ele traz as instruções e os arquivos prontos.
 
 ## Segurança
 
 - A ligação com o banco é só de leitura: nada movimenta dinheiro.
-- As chaves de acesso ficam com você. Nunca cole chaves numa conversa.
-- Os links dos prompts apontam para uma versão fixa dos arquivos, e cada arquivo embutido tem conferência de integridade (sha256).
+- As chaves de acesso ficam com você. Nunca cole chaves numa conversa. Mesmo operando o seu Chrome, o Claude para nas telas das chaves.
+- O link aponta para uma versão fixa do arquivo, e cada arquivo embutido nele tem conferência de integridade (sha256).
 - O Meu Pluggy é para pessoa física, não para conta de empresa.
 
 ## O que precisa
 
-- Uma conta no Claude com ferramenta de código. Feito para os planos pagos: a versão Supabase, o aviso diário automático e os dados guardados no painel dependem de recursos pagos.
+- Uma conta no Claude com ferramenta de código. A instalação no modo guiado funcionou numa conta gratuita (teste de dezembro de 2026).
+- A integração com o Chrome existe só nos planos pagos do Claude. O aviso diário automático usa tarefas agendadas, que podem não existir na sua conta.
 - O aplicativo do seu banco no celular, para autorizar a leitura.
