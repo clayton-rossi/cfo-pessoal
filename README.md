@@ -12,7 +12,7 @@ Copie o prompt abaixo e cole numa conversa nova no Claude. São quatro passos (c
 Quero instalar o meu CFO pessoal no Claude: o Controlador de Bolso.
 
 1. Com a ferramenta de código, baixe este arquivo exatamente como está, sem resumir:
-https://raw.githubusercontent.com/clayton-rossi/controlador-de-bolso/ed26eacd4028f19508c0f2e96e5900440d7e0cb8/cfo-pessoal.md
+https://raw.githubusercontent.com/clayton-rossi/cfo-pessoal/ed26eacd4028f19508c0f2e96e5900440d7e0cb8/cfo-pessoal.md
 2. Siga comigo as instruções que estão no começo desse arquivo, um passo por mensagem. Ele é grande: leia do disco só até a linha "# Arquivos embutidos" e extraia o resto com código.
 
 Antes de começar, verifique sozinho, sem me perguntar, se você consegue operar o meu Chrome nesta conversa. Se consegue, faça você mesmo tudo o que puder e pare só nas telas de login, de autorização e das chaves.
